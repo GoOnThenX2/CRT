@@ -745,5 +745,16 @@
     "NZDUSD_Daily_2026-12-08 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_0.54088_0.53706",
     "USDJPY_Daily_2026-12-08 00:00:00_Classic 3-Candle CRT_Bullish Classic Sweep_160.97501_160.23900",
     "USDCHF_Daily_2026-12-08 00:00:00_Inside Bar CRT_Bearish Inside Bar Sweep_0.85377_0.85037",
-    "JP225_Daily_2026-12-08 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_60737.57031_59328.76172"
+    "JP225_Daily_2026-12-08 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_60737.57031_59328.76172",
+    "EURUSD_Daily_2026-12-09 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_1.08778_1.08368",
+    "GBPUSD_Daily_2026-12-09 00:00:00_Multiple-Candle CRT_Bearish Multi-Bar Sweep_1.30361_1.29199",
+    "USDCAD_Daily_2026-12-09 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_1.42792_1.42407",
+    "AUDUSD_Daily_2026-12-09 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_0.65820_0.65522",
+    "NZDUSD_Daily_2026-12-09 00:00:00_Multiple-Candle CRT_Bearish Multi-Bar Sweep_0.54368_0.53624",
+    "USDJPY_Daily_2026-12-09 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_160.84000_160.14700",
+    "USDCHF_Daily_2026-12-09 00:00:00_Multiple-Candle CRT_Bearish Multi-Bar Sweep_0.85627_0.84458",
+    "US30_Daily_2026-12-08 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_50905.92188_50322.21094",
+    "SPX500_Daily_2026-12-08 00:00:00_Classic 3-Candle CRT_Bearish Classic Sweep_7265.62988_7200.66992",
+    "GER40_Daily_2026-12-09 00:00:00_Multiple-Candle CRT_Bearish Multi-Bar Sweep_25996.25000_25568.53906",
+    "XAUUSD_Daily_2026-12-09 00:00:00_Inside Bar CRT_Bullish Inside Bar Sweep_3826.30005_3778.89990"
 ]
