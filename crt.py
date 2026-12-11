@@ -261,7 +261,7 @@ def evaluate_crt(symbol, timeframe_name, df, df_weekly):
     return setup
 
 def run_bot_loop():
-    print("Starting CRT Yahoo Finance Scanner (Daily 11:01 PM WAT | Closed Sweep + Inside Range + FVG Only)...")
+    print("Starting CRT Yahoo Finance Scanner (Daily 5:30 AM WAT | Closed Sweep + Inside Range + FVG Only)...")
     sent_alerts = load_sent_alerts()
     sent_set = set(sent_alerts)
     new_alerts_found = False
