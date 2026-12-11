@@ -2,7 +2,7 @@ name: CRT Alert Bot
 
 on:
   schedule:
-    - cron: '1 22 * * *' # Daily at 22:01 UTC = 11:01 PM WAT
+    - cron: '30 4 * * *' # Daily at 04:30 UTC = 5:30 AM WAT
   workflow_dispatch:
 
 permissions:
