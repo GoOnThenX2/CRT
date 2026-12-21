@@ -797,5 +797,11 @@
     "SPX500_Daily_2026-12-16 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_7025.14014_6893.31982",
     "FRA40_Daily_2026-12-17 00:00:00_Classic 3-Candle CRT_Bearish Classic Sweep_8075.45020_8002.43994",
     "GBPUSD_Daily_2026-12-18 00:00:00_Classic 3-Candle CRT_Bearish Classic Sweep_1.27939_1.27231",
-    "USDCAD_Daily_2026-12-18 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_1.44811_1.44356"
+    "USDCAD_Daily_2026-12-18 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_1.44811_1.44356",
+    "AUDUSD_Weekly_2026-12-14 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_0.66130_0.64841",
+    "USDJPY_Daily_2026-12-18 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_162.17900_161.06100",
+    "GER40_Daily_2026-12-18 00:00:00_Multiple-Candle CRT_Bearish Multi-Bar Sweep_25470.69922_24778.39062",
+    "XAGUSD_Weekly_2026-12-14 00:00:00_Inside Bar CRT_Bullish Inside Bar Sweep_46.05500_42.24500",
+    "XAUUSD_Weekly_2026-12-14 00:00:00_Classic 3-Candle CRT_Bullish Classic Sweep_3881.19995_3662.30005",
+    "XAUUSD_Daily_2026-12-18 00:00:00_Classic 3-Candle CRT_Bullish Classic Sweep_3739.10010_3671.00000"
 ]
