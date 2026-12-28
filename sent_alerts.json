@@ -833,5 +833,10 @@
     "NZDUSD_Daily_2026-12-24 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_0.53930_0.53621",
     "USDJPY_Daily_2026-12-24 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_161.94501_161.51401",
     "USDCHF_Daily_2026-12-24 00:00:00_Inside Bar CRT_Bullish Inside Bar Sweep_0.86722_0.86410",
-    "JP225_Daily_2026-12-24 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_60903.51953_60182.46094"
+    "JP225_Daily_2026-12-24 00:00:00_2-Candle CRT_Bearish 2-Candle Rejection_60903.51953_60182.46094",
+    "EURUSD_Weekly_2026-12-21 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_1.07921_1.06679",
+    "AUDUSD_Weekly_2026-12-21 00:00:00_Classic 3-Candle CRT_Bearish Classic Sweep_0.65315_0.63771",
+    "JP225_Daily_2026-12-25 00:00:00_Multiple-Candle CRT_Bullish Multi-Bar Sweep_61653.91016_60168.12891",
+    "XAGUSD_Weekly_2026-12-21 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_43.71500_41.38100",
+    "XAUUSD_Weekly_2026-12-21 00:00:00_2-Candle CRT_Bullish 2-Candle Rejection_3770.50000_3632.69995"
 ]
